@@ -1,0 +1,238 @@
+﻿<UserControl x:Class="ProjectManagementApp.Views.Pages.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:ProjectManagementApp.Services"
+             xmlns:helpers="clr-namespace:ProjectManagementApp.Helpers">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel MaxWidth="820"
+                    HorizontalAlignment="Left">
+            <!-- Profile photo -->
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="{loc:Translate Key=ProfilePhoto}"
+                               Style="{StaticResource H2}"
+                               Margin="0,0,0,12"/>
+                    <StackPanel Orientation="Horizontal">
+                        <Grid Width="96"
+                              Height="96">
+                            <Ellipse Fill="#6366F1"/>
+                            <TextBlock Text="ðŸ‘¤"
+                                       Foreground="White"
+                                       FontSize="42"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"/>
+                            <Border CornerRadius="48"
+                                    ClipToBounds="True"
+                                    Visibility="{Binding ProfilePhotoPath, Converter={StaticResource StrEmptyToVis}}">
+                                <Image Source="{Binding ProfilePhotoPath, Converter={StaticResource PathToImage}}"
+                                       Stretch="UniformToFill"/>
+                            </Border>
+                        </Grid>
+                        <StackPanel Margin="20,0,0,0"
+                                    VerticalAlignment="Center">
+                            <Button Style="{StaticResource PrimaryButton}"
+                                    Content="{loc:Translate Key=ChangePhoto}"
+                                    Command="{Binding ChangePhotoCommand}"
+                                    HorizontalAlignment="Left"/>
+                            <Button Style="{StaticResource OutlineButton}"
+                                    Margin="0,8,0,0"
+                                    Content="{loc:Translate Key=RemovePhoto}"
+                                    Command="{Binding RemovePhotoCommand}"
+                                    HorizontalAlignment="Left"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <!-- Profile -->
+            <Border Style="{StaticResource Card}"
+                    Margin="0,16,0,0">
+                <StackPanel>
+                    <TextBlock Text="{loc:Translate Key=Profile}"
+                               Style="{StaticResource H2}"
+                               Margin="0,0,0,12"/>
+                    <UniformGrid Columns="2">
+                        <StackPanel Margin="0,0,6,0">
+                            <TextBlock Text="{loc:Translate Key=FullName}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,4"/>
+                            <TextBox Style="{StaticResource InputTextBox}"
+                                     Text="{Binding FullName, UpdateSourceTrigger=PropertyChanged}"/>
+                        </StackPanel>
+                        <StackPanel Margin="6,0,0,0">
+                            <TextBlock Text="{loc:Translate Key=Email}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,4"/>
+                            <TextBox Style="{StaticResource InputTextBox}"
+                                     Text="{Binding Email, UpdateSourceTrigger=PropertyChanged}"/>
+                        </StackPanel>
+                    </UniformGrid>
+                    <Button Style="{StaticResource PrimaryButton}"
+                            Content="{loc:Translate Key=Save}"
+                            Command="{Binding SaveProfileCommand}"
+                            Margin="0,12,0,0"
+                            HorizontalAlignment="Right"/>
+                </StackPanel>
+            </Border>
+            <!-- Appearance -->
+            <Border Style="{StaticResource Card}"
+                    Margin="0,16,0,0">
+                <StackPanel>
+                    <TextBlock Text="{loc:Translate Key=Theme}"
+                               Style="{StaticResource H2}"
+                               Margin="0,0,0,12"/>
+                    <TextBlock Text="{loc:Translate Key=Language}"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,6"/>
+                    <UniformGrid Columns="2"
+                                 Margin="0,0,0,14">
+                        <Button Style="{StaticResource OutlineButton}"
+                                Margin="0,0,4,0"
+                                Height="56"
+                                Content="🇺🇸  English"
+                                Command="{Binding SetLanguageCommand}"
+                                CommandParameter="en"/>
+                        <Button Style="{StaticResource OutlineButton}"
+                                Margin="4,0,0,0"
+                                Height="56"
+                                Content="🇸🇦  العربية"
+                                Command="{Binding SetLanguageCommand}"
+                                CommandParameter="ar"/>
+                    </UniformGrid>
+                    <TextBlock Text="{loc:Translate Key=Theme}"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,6"/>
+                    <UniformGrid Columns="2"
+                                 Margin="0,0,0,14">
+                        <Button Style="{StaticResource OutlineButton}"
+                                Margin="0,0,4,0"
+                                Height="56"
+                                Content="☀  Light"
+                                Command="{Binding SetThemeCommand}"
+                                CommandParameter="Light"/>
+                        <Button Style="{StaticResource OutlineButton}"
+                                Margin="4,0,0,0"
+                                Height="56"
+                                Content="🌙  Dark"
+                                Command="{Binding SetThemeCommand}"
+                                CommandParameter="Dark"/>
+                    </UniformGrid>
+                    <!-- 5 ACCENT COLOR SWATCHES -->
+                    <TextBlock Text="{loc:Translate Key=AccentColor}"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,8"/>
+                    <ItemsControl ItemsSource="{Binding AccentSwatches}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel Orientation="Horizontal"/>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Width="56"
+                                        Height="56"
+                                        Margin="0,0,10,0"
+                                        Padding="0"
+                                        Cursor="Hand"
+                                        Background="{Binding Brush}"
+                                        BorderThickness="0"
+                                        Command="{Binding DataContext.SetAccentCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        CommandParameter="{Binding Key}"
+                                        ToolTip="{Binding DisplayName}">
+                                    <Button.Template>
+                                        <ControlTemplate TargetType="Button">
+                                            <Grid>
+                                                <Border CornerRadius="28"
+                                                        Background="{TemplateBinding Background}"
+                                                        BorderBrush="#33000000"
+                                                        BorderThickness="1">
+                                                    <Border.Effect>
+                                                        <DropShadowEffect Color="Black"
+                                                                          Opacity="0.18"
+                                                                          BlurRadius="6"
+                                                                          ShadowDepth="2"/>
+                                                    </Border.Effect>
+                                                </Border>
+                                                <!-- Selected indicator (white check) -->
+                                                <TextBlock x:Name="Check"
+                                                           Text="âœ“"
+                                                           FontSize="22"
+                                                           FontWeight="Bold"
+                                                           Foreground="White"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center"
+                                                           Visibility="Collapsed"/>
+                                            </Grid>
+                                            <ControlTemplate.Triggers>
+                                                <DataTrigger Binding="{Binding IsSelected}"
+                                                        Value="True">
+                                                    <Setter TargetName="Check"
+                                                            Property="Visibility"
+                                                            Value="Visible"/>
+                                                </DataTrigger>
+                                            </ControlTemplate.Triggers>
+                                        </ControlTemplate>
+                                    </Button.Template>
+                                </Button>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock Text="{loc:Translate Key=AccentColorHint}"
+                               Style="{StaticResource Muted}"
+                               Margin="0,10,0,0"
+                               FontSize="12"/>
+                </StackPanel>
+            </Border>
+            <!-- Change password -->
+            <Border Style="{StaticResource Card}"
+                    Margin="0,16,0,0">
+                <StackPanel>
+                    <TextBlock Text="{loc:Translate Key=ChangePassword}"
+                               Style="{StaticResource H2}"
+                               Margin="0,0,0,12"/>
+                    <UniformGrid Columns="3">
+                        <StackPanel Margin="0,0,4,0">
+                            <TextBlock Text="{loc:Translate Key=Password}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,4"/>
+                            <PasswordBox Style="{StaticResource InputPasswordBox}"
+                                         x:Name="PbCurrent" PasswordChanged="PbCurrent_Changed"/>
+                        </StackPanel>
+                        <StackPanel Margin="4,0,4,0">
+                            <TextBlock Text="{loc:Translate Key=Password}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,4"/>
+                            <PasswordBox Style="{StaticResource InputPasswordBox}"
+                                         x:Name="PbNew" PasswordChanged="PbNew_Changed"/>
+                        </StackPanel>
+                        <StackPanel Margin="4,0,0,0">
+                            <TextBlock Text="{loc:Translate Key=ConfirmPassword}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,4"/>
+                            <PasswordBox Style="{StaticResource InputPasswordBox}"
+                                         x:Name="PbConfirm" PasswordChanged="PbConfirm_Changed"/>
+                        </StackPanel>
+                    </UniformGrid>
+                    <Button Style="{StaticResource PrimaryButton}"
+                            Content="{loc:Translate Key=Save}"
+                            Command="{Binding ChangePasswordCommand}"
+                            Margin="0,12,0,0"
+                            HorizontalAlignment="Right"/>
+                </StackPanel>
+            </Border>
+            <!-- About -->
+            <Border Style="{StaticResource Card}"
+                    Margin="0,16,0,16">
+                <StackPanel>
+                    <TextBlock Text="{loc:Translate Key=About}"
+                               Style="{StaticResource H2}"/>
+                    <TextBlock Style="{StaticResource Muted}"
+                               Margin="0,8,0,0">
+                        <Run Text="{loc:Translate Key=AppName}"/> Â· v1.0.0
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
+
+

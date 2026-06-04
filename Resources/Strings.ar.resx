@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName"><value>بروجكت فلو</value></data>
+  <data name="AppTagline"><value>خطّط. تابع. أنجز.</value></data>
+  <data name="LoginTitle"><value>تسجيل الدخول</value></data>
+  <data name="RegisterTitle"><value>إنشاء حساب</value></data>
+  <data name="Username"><value>اسم المستخدم</value></data>
+  <data name="Email"><value>البريد الإلكتروني</value></data>
+  <data name="Password"><value>كلمة المرور</value></data>
+  <data name="ConfirmPassword"><value>تأكيد كلمة المرور</value></data>
+  <data name="FullName"><value>الاسم الكامل</value></data>
+  <data name="RememberMe"><value>تذكرني</value></data>
+  <data name="ForgotPassword"><value>نسيت كلمة المرور؟</value></data>
+  <data name="LoginButton"><value>دخول</value></data>
+  <data name="RegisterButton"><value>إنشاء حساب</value></data>
+  <data name="NoAccount"><value>ليس لديك حساب؟</value></data>
+  <data name="HaveAccount"><value>لديك حساب بالفعل؟</value></data>
+  <data name="LoginSuccess"><value>تم تسجيل الدخول بنجاح</value></data>
+  <data name="LoginFailed"><value>بيانات الدخول غير صحيحة</value></data>
+  <data name="AccountLocked"><value>تم قفل الحساب بسبب محاولات فاشلة كثيرة. حاول لاحقاً.</value></data>
+  <data name="AttemptsLeft"><value>المحاولات المتبقية</value></data>
+  <data name="PasswordStrength"><value>قوة كلمة المرور</value></data>
+  <data name="Weak"><value>ضعيفة</value></data>
+  <data name="Medium"><value>متوسطة</value></data>
+  <data name="Strong"><value>قوية</value></data>
+  <data name="AgreeTerms"><value>أوافق على الشروط والأحكام</value></data>
+  <data name="PasswordRequirements"><value>8 أحرف على الأقل، مع حروف وأرقام</value></data>
+  <data name="Dashboard"><value>لوحة التحكم</value></data>
+  <data name="Projects"><value>المشاريع</value></data>
+  <data name="Tasks"><value>المهام</value></data>
+  <data name="Calendar"><value>التقويم</value></data>
+  <data name="Notes"><value>الملاحظات</value></data>
+  <data name="Team"><value>الفريق</value></data>
+  <data name="Settings"><value>الإعدادات</value></data>
+  <data name="Profile"><value>الملف الشخصي</value></data>
+  <data name="Logout"><value>تسجيل الخروج</value></data>
+  <data name="NewProject"><value>مشروع جديد</value></data>
+  <data name="ProjectName"><value>اسم المشروع</value></data>
+  <data name="Description"><value>الوصف</value></data>
+  <data name="StartDate"><value>تاريخ البدء</value></data>
+  <data name="EndDate"><value>تاريخ الانتهاء</value></data>
+  <data name="Status"><value>الحالة</value></data>
+  <data name="Priority"><value>الأولوية</value></data>
+  <data name="Budget"><value>الميزانية</value></data>
+  <data name="Planning"><value>تخطيط</value></data>
+  <data name="InProgress"><value>قيد التنفيذ</value></data>
+  <data name="Completed"><value>مكتمل</value></data>
+  <data name="OnHold"><value>متوقف</value></data>
+  <data name="Cancelled"><value>ملغي</value></data>
+  <data name="NewTask"><value>مهمة جديدة</value></data>
+  <data name="TaskTitle"><value>عنوان المهمة</value></data>
+  <data name="AssignTo"><value>إسناد إلى</value></data>
+  <data name="DueDate"><value>تاريخ الاستحقاق</value></data>
+  <data name="ToDo"><value>قيد الانتظار</value></data>
+  <data name="Done"><value>منجز</value></data>
+  <data name="Review"><value>مراجعة</value></data>
+  <data name="Low"><value>منخفضة</value></data>
+  <data name="High"><value>عالية</value></data>
+  <data name="Critical"><value>حرجة</value></data>
+  <data name="Save"><value>حفظ</value></data>
+  <data name="Cancel"><value>إلغاء</value></data>
+  <data name="Delete"><value>حذف</value></data>
+  <data name="Edit"><value>تعديل</value></data>
+  <data name="Add"><value>إضافة</value></data>
+  <data name="Search"><value>بحث</value></data>
+  <data name="Filter"><value>تصفية</value></data>
+  <data name="Export"><value>تصدير</value></data>
+  <data name="Import"><value>استيراد</value></data>
+  <data name="Refresh"><value>تحديث</value></data>
+  <data name="Yes"><value>نعم</value></data>
+  <data name="No"><value>لا</value></data>
+  <data name="Confirm"><value>تأكيد</value></data>
+  <data name="Loading"><value>جارٍ التحميل...</value></data>
+  <data name="Close"><value>إغلاق</value></data>
+  <data name="Language"><value>اللغة</value></data>
+  <data name="Theme"><value>المظهر</value></data>
+  <data name="LightMode"><value>الوضع الفاتح</value></data>
+  <data name="DarkMode"><value>الوضع الداكن</value></data>
+  <data name="Notifications"><value>الإشعارات</value></data>
+  <data name="ChangePassword"><value>تغيير كلمة المرور</value></data>
+  <data name="Backup"><value>نسخ احتياطي</value></data>
+  <data name="Restore"><value>استعادة</value></data>
+  <data name="About"><value>حول</value></data>
+  <data name="English"><value>الإنجليزية</value></data>
+  <data name="Arabic"><value>العربية</value></data>
+  <data name="SaveSuccess"><value>تم الحفظ بنجاح</value></data>
+  <data name="DeleteConfirm"><value>هل أنت متأكد من الحذف؟</value></data>
+  <data name="DeleteSuccess"><value>تم الحذف بنجاح</value></data>
+  <data name="ErrorOccurred"><value>حدث خطأ</value></data>
+  <data name="RequiredField"><value>هذا الحقل مطلوب</value></data>
+  <data name="InvalidEmail"><value>صيغة البريد الإلكتروني غير صحيحة</value></data>
+  <data name="PasswordMismatch"><value>كلمات المرور غير متطابقة</value></data>
+  <data name="WeakPassword"><value>كلمة المرور ضعيفة</value></data>
+  <data name="EmailExists"><value>البريد الإلكتروني مسجل مسبقاً</value></data>
+  <data name="UsernameExists"><value>اسم المستخدم مستخدم بالفعل</value></data>
+  <data name="RegisterSuccess"><value>تم إنشاء الحساب! جارٍ التحويل...</value></data>
+  <data name="Welcome"><value>مرحباً</value></data>
+  <data name="TotalProjects"><value>إجمالي المشاريع</value></data>
+  <data name="ActiveTasks"><value>المهام النشطة</value></data>
+  <data name="CompletedTasks"><value>المهام المنجزة</value></data>
+  <data name="TeamMembers"><value>أعضاء الفريق</value></data>
+  <data name="RecentProjects"><value>أحدث المشاريع</value></data>
+  <data name="UpcomingDeadlines"><value>المواعيد النهائية القادمة</value></data>
+  <data name="ProjectsByStatus"><value>المشاريع حسب الحالة</value></data>
+  <data name="Progress"><value>التقدم</value></data>
+  <data name="NoProjects"><value>لا توجد مشاريع — أنشئ أول مشروع لك!</value></data>
+  <data name="NoTasks"><value>لا توجد مهام. أضف واحدة للبدء.</value></data>
+  <data name="AllProjects"><value>كل المشاريع</value></data>
+  <data name="Unassigned"><value>غير مُسند</value></data>
+  <data name="Today"><value>اليوم</value></data>
+  <data name="PrevMonth"><value>السابق</value></data>
+  <data name="NextMonth"><value>التالي</value></data>
+  <data name="Month"><value>شهر</value></data>
+  <data name="Week"><value>أسبوع</value></data>
+  <!-- Notes -->
+  <data name="NewNote"><value>ملاحظة جديدة</value></data>
+  <data name="NoteTitle"><value>عنوان الملاحظة</value></data>
+  <data name="NoteContent"><value>محتوى الملاحظة</value></data>
+  <data name="NoteColor"><value>اللون</value></data>
+  <data name="NoNotes"><value>لا توجد ملاحظات — أضف أول واحدة!</value></data>
+  <data name="UpdatedAt"><value>آخر تحديث</value></data>
+  <!-- Profile photo -->
+  <data name="ProfilePhoto"><value>صورة الملف الشخصي</value></data>
+  <data name="ChangePhoto"><value>تغيير الصورة</value></data>
+  <data name="RemovePhoto"><value>إزالة الصورة</value></data>
+  <!-- Forgot password -->
+  <data name="ForgotPasswordTitle"><value>إعادة تعيين كلمة المرور</value></data>
+  <data name="ForgotPasswordInstructions"><value>أدخل البريد الإلكتروني المسجَّل وسنرسل إليك كلمة مرور جديدة مؤقتة.</value></data>
+  <data name="SendResetButton"><value>إرسال كلمة مرور جديدة</value></data>
+  <data name="ResetEmailSent"><value>تم إرسال كلمة مرور جديدة إلى {0}. تحقق من بريدك.</value></data>
+  <data name="EmailNotConfigured"><value>إرسال البريد غير مُهيَّأ (عيّن بيانات Gmail SMTP في EmailService.cs).</value></data>
+  <data name="EmailSendFailed"><value>تعذر إرسال البريد الإلكتروني.</value></data>
+  <data name="YourNewPasswordIs"><value>كلمة المرور الجديدة الخاصة بك هي:</value></data>
+  <data name="PasswordResetDone"><value>تمت إعادة تعيين كلمة المرور.</value></data>
+  <data name="EmailNotFound"><value>لا يوجد حساب مسجَّل بهذا البريد.</value></data>
+   <!-- Team -->
+  <data name="AddMember"><value>إضافة عضو</value></data>
+  <data name="EditMember"><value>تعديل عضو</value></data>
+  <data name="RemoveMember"><value>إزالة</value></data>
+  <data name="Role"><value>الدور</value></data>
+  <data name="AdminOnlyHint"><value>يحق للمشرفين فقط إضافة الأعضاء أو تعديلهم أو إزالتهم.</value></data>
+  <data name="KeepCurrentPasswordHint"><value>اترك الحقل فارغاً للإبقاء على كلمة المرور الحالية.</value></data>
+  <data name="NoMembers"><value>لا يوجد أعضاء في الفريق</value></data>
+  <data name="NoMembersHint"><value>اضغط تحديث لإعادة التحميل، أو استخدم إضافة عضو لإنشاء واحد.</value></data>
+  <!-- Accent color -->
+  <data name="AccentColor"><value>لون التمييز</value></data>
+  <data name="AccentColorHint"><value>اختر لوناً — يتكيف تلقائياً مع الوضع الفاتح والداكن.</value></data>
+</root>

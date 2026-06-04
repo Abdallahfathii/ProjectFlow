@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppName"><value>ProjectFlow</value></data>
+  <data name="AppTagline"><value>Plan. Track. Deliver.</value></data>
+  <data name="LoginTitle"><value>Login</value></data>
+  <data name="RegisterTitle"><value>Register</value></data>
+  <data name="Username"><value>Username</value></data>
+  <data name="Email"><value>Email</value></data>
+  <data name="Password"><value>Password</value></data>
+  <data name="ConfirmPassword"><value>Confirm Password</value></data>
+  <data name="FullName"><value>Full Name</value></data>
+  <data name="RememberMe"><value>Remember Me</value></data>
+  <data name="ForgotPassword"><value>Forgot Password?</value></data>
+  <data name="LoginButton"><value>Sign In</value></data>
+  <data name="RegisterButton"><value>Create Account</value></data>
+  <data name="NoAccount"><value>Don't have an account?</value></data>
+  <data name="HaveAccount"><value>Already have an account?</value></data>
+  <data name="LoginSuccess"><value>Login successful</value></data>
+  <data name="LoginFailed"><value>Invalid credentials</value></data>
+  <data name="AccountLocked"><value>Account locked due to too many failed attempts. Try again later.</value></data>
+  <data name="AttemptsLeft"><value>Attempts left</value></data>
+  <data name="PasswordStrength"><value>Password strength</value></data>
+  <data name="Weak"><value>Weak</value></data>
+  <data name="Medium"><value>Medium</value></data>
+  <data name="Strong"><value>Strong</value></data>
+  <data name="AgreeTerms"><value>I agree to the Terms &amp; Conditions</value></data>
+  <data name="PasswordRequirements"><value>At least 8 chars, with letters &amp; numbers</value></data>
+  <data name="Dashboard"><value>Dashboard</value></data>
+  <data name="Projects"><value>Projects</value></data>
+  <data name="Tasks"><value>Tasks</value></data>
+  <data name="Calendar"><value>Calendar</value></data>
+  <data name="Notes"><value>Notes</value></data>
+  <data name="Team"><value>Team</value></data>
+  <data name="Settings"><value>Settings</value></data>
+  <data name="Profile"><value>Profile</value></data>
+  <data name="Logout"><value>Logout</value></data>
+  <data name="NewProject"><value>New Project</value></data>
+  <data name="ProjectName"><value>Project Name</value></data>
+  <data name="Description"><value>Description</value></data>
+  <data name="StartDate"><value>Start Date</value></data>
+  <data name="EndDate"><value>End Date</value></data>
+  <data name="Status"><value>Status</value></data>
+  <data name="Priority"><value>Priority</value></data>
+  <data name="Budget"><value>Budget</value></data>
+  <data name="Planning"><value>Planning</value></data>
+  <data name="InProgress"><value>In Progress</value></data>
+  <data name="Completed"><value>Completed</value></data>
+  <data name="OnHold"><value>On Hold</value></data>
+  <data name="Cancelled"><value>Cancelled</value></data>
+  <data name="NewTask"><value>New Task</value></data>
+  <data name="TaskTitle"><value>Task Title</value></data>
+  <data name="AssignTo"><value>Assign To</value></data>
+  <data name="DueDate"><value>Due Date</value></data>
+  <data name="ToDo"><value>To Do</value></data>
+  <data name="Done"><value>Done</value></data>
+  <data name="Review"><value>Review</value></data>
+  <data name="Low"><value>Low</value></data>
+  <data name="High"><value>High</value></data>
+  <data name="Critical"><value>Critical</value></data>
+  <data name="Save"><value>Save</value></data>
+  <data name="Cancel"><value>Cancel</value></data>
+  <data name="Delete"><value>Delete</value></data>
+  <data name="Edit"><value>Edit</value></data>
+  <data name="Add"><value>Add</value></data>
+  <data name="Search"><value>Search</value></data>
+  <data name="Filter"><value>Filter</value></data>
+  <data name="Export"><value>Export</value></data>
+  <data name="Import"><value>Import</value></data>
+  <data name="Refresh"><value>Refresh</value></data>
+  <data name="Yes"><value>Yes</value></data>
+  <data name="No"><value>No</value></data>
+  <data name="Confirm"><value>Confirm</value></data>
+  <data name="Loading"><value>Loading...</value></data>
+  <data name="Close"><value>Close</value></data>
+  <data name="Language"><value>Language</value></data>
+  <data name="Theme"><value>Theme</value></data>
+  <data name="LightMode"><value>Light Mode</value></data>
+  <data name="DarkMode"><value>Dark Mode</value></data>
+  <data name="Notifications"><value>Notifications</value></data>
+  <data name="ChangePassword"><value>Change Password</value></data>
+  <data name="Backup"><value>Backup</value></data>
+  <data name="Restore"><value>Restore</value></data>
+  <data name="About"><value>About</value></data>
+  <data name="English"><value>English</value></data>
+  <data name="Arabic"><value>Arabic</value></data>
+  <data name="SaveSuccess"><value>Saved successfully</value></data>
+  <data name="DeleteConfirm"><value>Are you sure you want to delete?</value></data>
+  <data name="DeleteSuccess"><value>Deleted successfully</value></data>
+  <data name="ErrorOccurred"><value>An error occurred</value></data>
+  <data name="RequiredField"><value>This field is required</value></data>
+  <data name="InvalidEmail"><value>Invalid email format</value></data>
+  <data name="PasswordMismatch"><value>Passwords do not match</value></data>
+  <data name="WeakPassword"><value>Password is too weak</value></data>
+  <data name="EmailExists"><value>Email is already registered</value></data>
+  <data name="UsernameExists"><value>Username is already taken</value></data>
+  <data name="RegisterSuccess"><value>Account created! Redirecting...</value></data>
+  <data name="Welcome"><value>Welcome</value></data>
+  <data name="TotalProjects"><value>Total Projects</value></data>
+  <data name="ActiveTasks"><value>Active Tasks</value></data>
+  <data name="CompletedTasks"><value>Completed Tasks</value></data>
+  <data name="TeamMembers"><value>Team Members</value></data>
+  <data name="RecentProjects"><value>Recent Projects</value></data>
+  <data name="UpcomingDeadlines"><value>Upcoming Deadlines</value></data>
+  <data name="ProjectsByStatus"><value>Projects by Status</value></data>
+  <data name="Progress"><value>Progress</value></data>
+  <data name="NoProjects"><value>No projects yet — create your first one!</value></data>
+  <data name="NoTasks"><value>No tasks. Add one to get started.</value></data>
+  <data name="AllProjects"><value>All Projects</value></data>
+  <data name="Unassigned"><value>Unassigned</value></data>
+  <data name="Today"><value>Today</value></data>
+  <data name="PrevMonth"><value>Previous</value></data>
+  <data name="NextMonth"><value>Next</value></data>
+  <data name="Month"><value>Month</value></data>
+  <data name="Week"><value>Week</value></data>
+  <!-- Notes -->
+  <data name="NewNote"><value>New Note</value></data>
+  <data name="NoteTitle"><value>Note Title</value></data>
+  <data name="NoteContent"><value>Note Content</value></data>
+  <data name="NoteColor"><value>Color</value></data>
+  <data name="NoNotes"><value>No notes yet — add your first one!</value></data>
+  <data name="UpdatedAt"><value>Updated</value></data>
+  <!-- Profile photo -->
+  <data name="ProfilePhoto"><value>Profile Photo</value></data>
+  <data name="ChangePhoto"><value>Change Photo</value></data>
+  <data name="RemovePhoto"><value>Remove Photo</value></data>
+  <!-- Forgot password -->
+  <data name="ForgotPasswordTitle"><value>Reset Password</value></data>
+  <data name="ForgotPasswordInstructions"><value>Enter the email you registered with. We'll send you a new temporary password.</value></data>
+  <data name="SendResetButton"><value>Send New Password</value></data>
+  <data name="ResetEmailSent"><value>A new password was sent to {0}. Check your inbox.</value></data>
+  <data name="EmailNotConfigured"><value>Email sending is not configured (set Gmail SMTP credentials in EmailService.cs).</value></data>
+  <data name="EmailSendFailed"><value>The email could not be sent.</value></data>
+  <data name="YourNewPasswordIs"><value>Your new password is:</value></data>
+  <data name="PasswordResetDone"><value>Your password has been reset.</value></data>
+  <data name="EmailNotFound"><value>No account is registered with that email.</value></data>
+   <!-- Team -->
+  <data name="AddMember"><value>Add Member</value></data>
+  <data name="EditMember"><value>Edit Member</value></data>
+  <data name="RemoveMember"><value>Remove</value></data>
+  <data name="Role"><value>Role</value></data>
+  <data name="AdminOnlyHint"><value>Only administrators can add, edit or remove team members.</value></data>
+  <data name="KeepCurrentPasswordHint"><value>Leave blank to keep the current password.</value></data>
+  <data name="NoMembers"><value>No team members found</value></data>
+  <data name="NoMembersHint"><value>Click Refresh to reload, or use Add Member to create one.</value></data>
+  
+  <data name="AccentColor"><value>Accent Color</value></data>
+  <data name="AccentColorHint"><value>Choose an accent — it adapts automatically to light and dark mode.</value></data>
+</root>
